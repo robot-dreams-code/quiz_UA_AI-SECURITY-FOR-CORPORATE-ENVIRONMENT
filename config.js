@@ -7,7 +7,7 @@
 window.QUIZ_CONFIG = {
   // ID таблиці з її адреси: https://docs.google.com/spreadsheets/d/<ОСЬ_ЦЕЙ_ID>/edit
   // Таблиця має бути відкрита: «Усі, хто має посилання — Читач».
-  sheetId: "",
+  sheetId: "1rhgRUQso0SEB8XKY87-jxjh9RGPuwXfUhuLcwPmzUYw",
 
   // Назви вкладок у таблиці
   tabs: {
